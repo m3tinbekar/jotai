@@ -151,7 +151,7 @@ export const useQueryAtomData = <
     use(
       // Here we suspend the tree. This will only be triggered in the scenario
       // when you use `network-only` for refetch in Error Boundary retry logic, in that case tree doesn't suspend
-      // causing possible "throwed - retry in boundary - throwed - retry in boundary" cycle.
+      // causing possible "thrown - retry in boundary - thrown - retry in boundary" cycle.
       // (in case of Jotai URQL bindings only).
       // eslint-disable-next-line promise/avoid-new
       new Promise((resolve) => {
